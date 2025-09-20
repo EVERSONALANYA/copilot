@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis Geoespacial de Robos y Hurtos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Análisis Geoespacial de Robos y Hurtos</h1>
+        <h2>Distrito de Jesús Nazareno - Huamanga - Ayacucho (2025)</h2>
+    </header>
+    <section class="filters">
+        <label for="crime-type">Tipo de delito:</label>
+        <select id="crime-type">
+            <option value="todos">Todos</option>
+            <option value="robo">Robo</option>
+            <option value="hurto">Hurto</option>
+        </select>
+        <label for="date-range">Fecha:</label>
+        <input type="date" id="start-date">
+        <input type="date" id="end-date">
+        <button id="apply-filters">Aplicar filtros</button>
+    </section>
+    <section class="map-section">
+        <div id="map">[Mapa interactivo aquí]</div>
+    </section>
+    <section class="statistics">
+        <h3>Estadísticas</h3>
+        <div id="stats-content">[Contenido estadístico aquí]</div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Análisis Geoespacial - Jesús Nazareno</p>
+    </footer>
+</body>
+</html>
